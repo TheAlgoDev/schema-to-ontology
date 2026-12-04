@@ -1,0 +1,7 @@
+source,record_id,asset_id,site_code,status
+erp,E1,A-100,plant-north,ACTIVE
+erp,E2,A-200,plant-south,RETIRED
+maintenance,M1,A-100,N,in_service
+maintenance,M2,A-300,S,in_service
+maintenance,M3,,N,in_service
+maintenance,M4,A-400,S,pending

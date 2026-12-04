@@ -1,0 +1,13 @@
+Validation Report
+Conforms: True
+
+NEGATIVE CONTROL: removed A-100 site
+Validation Report
+Conforms: False
+Results (1):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:class ex:Site ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:nodeKind sh:IRI ; sh:path ex:locatedAt ]
+	Focus Node: <https://example.org/evidence/asset/A-100>
+	Result Path: ex:locatedAt
+	Message: Less than 1 values on <https://example.org/evidence/asset/A-100>->ex:locatedAt

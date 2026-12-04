@@ -1,0 +1,9 @@
+@prefix ex: <https://example.org/evidence/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+ex:EquipmentShape a sh:NodeShape ; sh:targetClass ex:Equipment ;
+  sh:property [ sh:path ex:assetId ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:property [ sh:path ex:locatedAt ; sh:minCount 1 ; sh:maxCount 1 ; sh:class ex:Site ; sh:nodeKind sh:IRI ] ;
+  sh:property [ sh:path ex:status ; sh:minCount 1 ; sh:maxCount 1 ; sh:in (ex:Operational ex:Retired) ] ;
+  sh:property [ sh:path prov:wasDerivedFrom ; sh:minCount 1 ; sh:class ex:AssetRecord ] .

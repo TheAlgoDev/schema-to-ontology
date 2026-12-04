@@ -1,0 +1,21 @@
+{
+  "sites": {
+    "erp": {
+      "plant-north": "north",
+      "plant-south": "south"
+    },
+    "maintenance": {
+      "N": "north",
+      "S": "south"
+    }
+  },
+  "statuses": {
+    "erp": {
+      "ACTIVE": "Operational",
+      "RETIRED": "Retired"
+    },
+    "maintenance": {
+      "in_service": "Operational"
+    }
+  }
+}

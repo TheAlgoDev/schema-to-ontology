@@ -1,0 +1,58 @@
+@prefix ex: <https://example.org/evidence/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/evidence/asset/A-100> a ex:Equipment ;
+    prov:wasDerivedFrom <https://example.org/evidence/record/erp/E1>,
+        <https://example.org/evidence/record/maintenance/M1> ;
+    ex:assetId "A-100" ;
+    ex:locatedAt <https://example.org/evidence/site/north> ;
+    ex:status ex:Operational .
+
+<https://example.org/evidence/asset/A-200> a ex:Equipment ;
+    prov:wasDerivedFrom <https://example.org/evidence/record/erp/E2> ;
+    ex:assetId "A-200" ;
+    ex:locatedAt <https://example.org/evidence/site/south> ;
+    ex:status ex:Retired .
+
+<https://example.org/evidence/asset/A-300> a ex:Equipment ;
+    prov:wasDerivedFrom <https://example.org/evidence/record/maintenance/M2> ;
+    ex:assetId "A-300" ;
+    ex:locatedAt <https://example.org/evidence/site/south> ;
+    ex:status ex:Operational .
+
+ex:assetId a owl:DatatypeProperty .
+
+ex:locatedAt a owl:ObjectProperty .
+
+ex:status a owl:ObjectProperty .
+
+ex:Retired a ex:Status .
+
+<https://example.org/evidence/record/erp/E1> a ex:AssetRecord .
+
+<https://example.org/evidence/record/erp/E2> a ex:AssetRecord .
+
+<https://example.org/evidence/record/maintenance/M1> a ex:AssetRecord .
+
+<https://example.org/evidence/record/maintenance/M2> a ex:AssetRecord .
+
+<https://example.org/evidence/site/north> a ex:Site .
+
+ex:Operational a ex:Status .
+
+ex:Site a owl:Class ;
+    rdfs:label "Site" .
+
+ex:Status a owl:Class ;
+    rdfs:label "Operational status category" .
+
+<https://example.org/evidence/site/south> a ex:Site .
+
+ex:Equipment a owl:Class ;
+    rdfs:label "Equipment" ;
+    rdfs:comment "An identified physical asset in this teaching example." .
+
+ex:AssetRecord a owl:Class ;
+    rdfs:label "Source asset record" .

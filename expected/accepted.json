@@ -1,0 +1,30 @@
+[
+  {
+    "source": "erp",
+    "record_id": "E1",
+    "asset_id": "A-100",
+    "site": "north",
+    "status": "Operational"
+  },
+  {
+    "source": "erp",
+    "record_id": "E2",
+    "asset_id": "A-200",
+    "site": "south",
+    "status": "Retired"
+  },
+  {
+    "source": "maintenance",
+    "record_id": "M1",
+    "asset_id": "A-100",
+    "site": "north",
+    "status": "Operational"
+  },
+  {
+    "source": "maintenance",
+    "record_id": "M2",
+    "asset_id": "A-300",
+    "site": "south",
+    "status": "Operational"
+  }
+]

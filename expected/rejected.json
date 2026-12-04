@@ -1,0 +1,12 @@
+[
+  {
+    "source": "maintenance",
+    "record_id": "M3",
+    "reason": "missing identifier"
+  },
+  {
+    "source": "maintenance",
+    "record_id": "M4",
+    "reason": "unmapped site or status"
+  }
+]

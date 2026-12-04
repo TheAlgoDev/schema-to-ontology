@@ -1,0 +1,4 @@
+PREFIX ex: <https://example.org/evidence/>
+SELECT ?assetId ?site WHERE {
+  ?asset a ex:Equipment ; ex:assetId ?assetId ; ex:locatedAt ?site ; ex:status ex:Operational .
+} ORDER BY ?assetId

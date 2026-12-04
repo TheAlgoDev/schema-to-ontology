@@ -1,0 +1,17 @@
+{
+  "expected/accepted.json": "464ec34b48c2d9d75dc2b2da3ff13bbcde772a78b0dedc5fe531d5d98a476f20",
+  "expected/mapped.ttl": "3e9a1778ee5f1f5dca79539f3230ef5ceb4679cf97c2797064f4212c25be36a5",
+  "expected/query-results.json": "b4d244fcd334e936fc0882abf7b9975646e9f0270b2ac459ddd462f807cc885f",
+  "expected/rejected.json": "769b0f9254fd70994f85152b1da81a7d30d3c45f4c030afff8a16548579eb18d",
+  "expected/summary.json": "4ba281e6b47f4f74e066cf10690767d126e87ce8680427f62dbc68faec284314",
+  "expected/validation.txt": "d0ed6991d732092dacfd77ddc8c7ef7734f5a9b34547c0fb3951c1520d9501ee",
+  "LICENSE.txt": "f6a892258121d048ee7474f668351590d5b7cf2b9c87be30fdf94bcf111c715e",
+  "mapping.json": "4137d886c7defa49c70c82bd2600fc84ed7b879fb73cfef51f6d60b3c63d32f0",
+  "ontology.ttl": "9ef5e905e9a90481a3872aa7b883cef353830004a0ee33189f4392e9489d8d90",
+  "operational-assets.rq": "c45f0dd7d22b43656ffcacb62c79e50364fe107ed854d7d87488b09eabdbb964",
+  "README.txt": "11a6f4927241d419ca4699f43afb57c55776f137dd9637c3dfbf14efe8527295",
+  "records.csv": "264e80b8b0b5aa8b9cc90daa5dd82a630133661574d0b2826df64a45c1b14cb1",
+  "reproduce.py": "d1a62e28d7a84d8f864919f684462e1e6055d5d8cd1a3438278a9b0e94c60c8f",
+  "requirements.txt": "bcbf363e97fbbc6f45babde54e6d7f98cf837c6b7f89e571cee3c3025784feee",
+  "shapes.ttl": "10658d60f10aa315694dc6ad3580ae78f9c5641384ce57a05dde657d129e165d"
+}

@@ -1,0 +1,9 @@
+{
+  "input_rows": 6,
+  "accepted_rows": 4,
+  "quarantined_rows": 2,
+  "distinct_assets": 3,
+  "operational_assets": 2,
+  "mapped_graph_conforms": true,
+  "missing_site_conforms": false
+}
